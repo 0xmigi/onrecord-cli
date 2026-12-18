@@ -6,10 +6,10 @@
   "homepage": "https://solanaprograms.dev",
   "repository": {
     "type": "git",
-    "url": "https://github.com/0xmigi/onrecord.git"
+    "url": "https://github.com/0xmigi/onrecord-cli.git"
   },
   "bugs": {
-    "url": "https://github.com/0xmigi/onrecord/issues"
+    "url": "https://github.com/0xmigi/onrecord-cli/issues"
   },
   "bin": {
     "onrecord": "./dist/cli.js"

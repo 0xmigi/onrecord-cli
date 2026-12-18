@@ -5,7 +5,7 @@ Command-line verification diagnostics from [On Record](https://solanaprograms.de
 Zero runtime dependencies. Builds nothing and needs no Docker.
 
 ```bash
-npx github:0xmigi/onrecord verify <program-id>
+npx github:0xmigi/onrecord-cli verify <program-id>
 ```
 
 ## What `onrecord verify` checks
@@ -35,7 +35,7 @@ Exit code `0` means verified, so you can gate a CI step directly:
 
 ```yaml
 - name: Check Solana verified build
-  run: npx github:0xmigi/onrecord verify <PROGRAM_ID>
+  run: npx github:0xmigi/onrecord-cli verify <PROGRAM_ID>
   env:
     GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 ```
@@ -45,8 +45,8 @@ Exit code `0` means verified, so you can gate a CI step directly:
 Requires Node 20+:
 
 ```bash
-git clone https://github.com/0xmigi/onrecord.git
-cd onrecord
+git clone https://github.com/0xmigi/onrecord-cli.git
+cd onrecord-cli
 npm install
 npm run build
 node dist/cli.js verify <program-id>
